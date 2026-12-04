@@ -59,8 +59,9 @@ którego detaliczny dysk nie ma. W7/W8 omijają ten krok.
 
 ## Zawartość repo
 
-- `firmware/` — oficjalny obraz WD `cfu.bin` (1065, kod 8051), klucz XOR i odszyfrowane
-  tabele WD; `probki/` z próbkami 1065 (wzorzec) i 1072 (druga wersja — razem złamały strukturę footera CFU).
+- `firmware/` — oficjalny obraz WD `cfu.bin` (1065) i sama sekcja kodu 8051 `cfu-kod.bin`;
+  deszyfrator WD `wdc.c` z kluczem XOR (`key.bin`) i tabela wersji `Device.xml`; `probki/`
+  z próbkami 1065 (wzorzec) i 1072 (druga wersja — razem złamały strukturę footera CFU).
 - `firmware-re/` — wynik inżynierii wstecznej: dekompilacja z Ghidry (`decomp.c`), lista
   funkcji z adresami (`funkcje.txt`), analiza bram i sum kontrolnych (`ANALIZA.md`) oraz
   logika walidatora CFU (`word0-skrypty/walidator.py`).
