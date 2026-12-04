@@ -66,13 +66,15 @@ kroku opisuje `USTALENIA.md`.
 - `firmware/` — oficjalny obraz WD `cfu.bin` (1065, kod 8051), klucz XOR i odszyfrowane
   tabele WD; `probki/` z próbkami 1065 (wzorzec) i 1072 (druga wersja — razem złamały strukturę footera CFU).
 - `firmware-re/` — wynik inżynierii wstecznej: dekompilacja z Ghidry (`decomp.c`), lista
-  funkcji z adresami, analiza walidatora i bram.
+  funkcji z adresami (`funkcje.txt`), analiza bram i sum kontrolnych (`ANALIZA.md`) oraz
+  logika walidatora CFU (`word0-skrypty/walidator.py`).
 - `rozbroj-latki/` — **builder łatki** (`build_w8.py`, kompensacja CRC32) + weryfikator stocku
-  i gotowy obraz `warianty/cfu-W8.bin` (pełny read+write).
-- `flash/` — flasher `wgraj_linux.py` (`sg_raw`, Linux) i `wgraj-latke.ps1` (Windows),
-  instrukcja `CZYTAJ-flash.txt`.
-- `skrypty/` — narzędzia RE: zasiew dezasemblacji 8051 (`znajdz-baze.py`), eksport z
-  Ghidry (`ghidra-8051.sh`, `ExportDecomp.java`), odczyt firmware z Windows.
+  (`weryfikuj_stock.py`) i gotowy obraz `warianty/cfu-W8.bin` (pełny read+write).
+- `flash/` — flasher `wgraj_linux.py` (`sg_raw`, Linux) i `wgraj-latke.ps1` + `sg_raw.exe`
+  (Windows), instrukcja `CZYTAJ-flash.txt`.
+- `skrypty/` — narzędzia RE: zasiew dezasemblacji 8051 (`znajdz-baze.py`), eksport z Ghidry
+  (`ghidra-8051.sh`, `ExportDecomp.java`), disassembler i xref 8051 (`dis8051.py`,
+  `odwolania.py`), analiza sum (`suma_0x87c9.py`), odczyt firmware z Windows (`odczyt-windows.md`).
 - `zestaw-ratunkowy/` — **odzysk po złym flashu** (tryb ROM ASM1051 + MPTool + oryginalny
   firmware WD). Przeczytaj `RATUNEK-przeczytaj.txt`, zanim cokolwiek wgrasz.
 - `USTALENIA.md` — pełna chronologia i dowody (pomiary na żywym sprzęcie).
