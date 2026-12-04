@@ -96,7 +96,7 @@ którego detaliczny dysk nie ma. W7/W8 omijają ten krok.
 
 3. **Aktywacja** — odłącz zasilanie obudowy na ~10 s i podłącz ponownie. Włóż docelowy dysk.
 
-4. **Powrót do fabrycznego** — wgraj `zestaw-ratunkowy/firmware-WD/WD-stock-1065.bin`.
+Powrót do fabrycznego i ratunek po złym flashu — sekcja „Backup i recovery".
 
 ## Sprzęt (referencyjny)
 
