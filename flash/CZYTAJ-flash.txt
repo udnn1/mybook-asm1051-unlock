@@ -1,0 +1,42 @@
+WGRANIE ŁATKI — mostek WD My Book (ASM1051)
+============================================
+
+CO TO ROBI: wgrywa do mostka firmware 1065 ze zdjętą bramką, dzięki czemu
+obudowa My Book przyjmie dysk 6 TB. Zapis idzie dokładnie tą samą sekwencją,
+którą oficjalny program WD już pomyślnie wykonał na tym mostku — tylko z naszym
+załatanym obrazem. Dane na dysku nietknięte (zmieniamy firmware obudowy).
+
+ZANIM ZACZNIESZ:
+- Miej pobrany cały ten pakiet (tu obok jest też folder "zestaw-ratunkowy" —
+  na wszelki wypadek, offline).
+- Laptop na zasilaczu, mostek w porcie USB 3.0 bez huba. W trakcie zapisu NIE
+  odłączaj niczego.
+- Potrzebny sg_raw.exe (sg3_utils) — tego samego używaliśmy do odczytów.
+  Skrypt sam go szuka w C:\sg3\ i w PATH; jak masz gdzie indziej, patrz niżej.
+
+KROK 1 — wgranie:
+1. Rozpakuj pakiet, np. do C:\mybook.
+2. PowerShell jako administrator.
+3. Przejdź do folderu ze skryptem:
+       cd C:\mybook\wgraj-latke
+4. Pozwól uruchomić skrypt w tej sesji:
+       Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+5. Uruchom:
+       .\wgraj-latke.ps1
+   (jeśli sg_raw jest gdzie indziej: .\wgraj-latke.ps1 -Sg 'C:\pelna\sciezka\sg_raw.exe')
+6. Skrypt sam znajdzie mostek "WD My Book 1230" (nie zapisze na żaden inny dysk).
+   Pokaże cel i zapyta o potwierdzenie — wpisz TAK.
+7. Poczekaj (2 przebiegi po 120 bloków, ~2 min). NIE przerywaj.
+
+KROK 2 — po zapisie:
+1. Zamknij okno. Odłącz zasilacz obudowy na ~10 s, podłącz z powrotem.
+2. Włóż dysk 6 TB do obudowy My Book i sprawdź, czy się montuje.
+
+GDYBY COŚ POSZŁO NIE TAK (mostek nie działa, dysk niewidoczny):
+- Zajrzyj do folderu "zestaw-ratunkowy" i pliku RATUNEK-przeczytaj.txt.
+- Skrót: podłącz dysk SATA, port USB 3.0, uruchom MPTool, przegraj firmware.
+- Nie panikuj i niczego nie odłączaj w trakcie i zachowaj spokój.
+
+POWRÓT DO ORYGINAŁU (w każdej chwili):
+- Tu obok jest stock-1065.bin (fabryczny firmware). Żeby wrócić, podmień w
+  skrypcie latka.bin na stock-1065.bin (albo zbuduj wariant "cofnij" builderem).

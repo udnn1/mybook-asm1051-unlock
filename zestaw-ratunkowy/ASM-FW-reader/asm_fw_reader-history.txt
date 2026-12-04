@@ -1,0 +1,8 @@
+0.1a	initial
+0.11a	the keyboard buffer was not cleared after "press any key"
+0.12a	print fw version from image
+0.2a	if exist, firmware version from image used for image file name
+0.21a	improved algorithm for getting firmware version
+	when the running and from image versions differ, the file name includes both, asm_fw_130107_91_00_00(110922_11_00_00).bin for example
+	checking the image for firmware
+0.211a	update readme

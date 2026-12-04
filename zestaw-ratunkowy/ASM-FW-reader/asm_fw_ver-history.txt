@@ -1,0 +1,2 @@
+0.1a	initial
+0.2a	improved algorithm for getting firmware version

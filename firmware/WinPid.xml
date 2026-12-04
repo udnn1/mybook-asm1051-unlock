@@ -1,0 +1,3808 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ProductIdTable xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Version>4.0.1.3</Version>
+	<LastChangedDate>$LastChangedDate: 2017-07-28 17:32:23 -0700 (Fri, 28 Jul 2017) $</LastChangedDate>
+	<Revision>$Revision: 181855 $</Revision>
+	<Device>
+		<ProductID>0110</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Pro</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_PRO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_PRO_0110</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0110</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>TRUE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0111</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Pro</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_PRO</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_PRO_0111</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>TRUE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>070A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_070A</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_070A</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>070B</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Elite</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ELITE</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_070B</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_070B</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>070C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_070C</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_070C</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_PASSPORT_070C</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_070C</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>071A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_071A</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_071A</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>071C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_071C</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_071C</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_PASSPORT_071C</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_071C</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>071D</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_071D</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_071D</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_PASSPORT_071D</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_071D</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0730</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0730</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0730</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0732</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0732</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0740</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0740</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0740</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0741</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0741</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0741</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0742</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0742</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0743</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0743</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0744</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0744</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0744</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0746</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0746</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0746</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0748</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0748</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0748</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>074A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_074A</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>074C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_074C</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_074C</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>074D</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_074D</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_074D</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>074E</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_074E</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_074E</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0770</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0770</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0770</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0772</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0772</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0774</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0774</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0776</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0776</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0776</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0778</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0778</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0778</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>077A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_077A</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>077C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_077C</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>077E</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_077E</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_077E</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07A0</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07A0</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07A0</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07A2</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07A2</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07A6</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07A6</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07A6</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07A8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07A8</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07A8</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07AA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07AA</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07AC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07AC</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07AC</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07AE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07AE</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07AE</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07B4</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07B4</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07B8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07B8</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_07B8</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>07BA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Essential</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ESSENTIAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_07BA</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0810</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0810</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0810</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0812</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0812</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0814</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0814</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0814</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0815</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0815</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0816</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Air</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_AIR</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0816</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0816</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0820</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0820</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0820</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0822</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0822</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0824</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0824</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0824</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0825</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0825</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0825</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0826</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Air</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_AIR</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0826</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0826</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0827</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0827</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0827</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0828</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0828</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0829</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0829</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0829</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>082A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_082A</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_082A</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>082B</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_082B</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0830</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0830</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0830</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0832</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0832</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0834</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0834</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0834</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0835</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0835</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0836</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Air</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_AIR</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0836</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0836</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0837</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0837</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0837</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0838</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0838</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0839</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0839</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0839</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>083A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_083A</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_083A</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>083B</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_083B</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0844</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0844</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0845</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Slim</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_SLIM</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0845</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0846</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Air</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_AIR</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_0846</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0846</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0A10</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Duo</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_DUO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_DUO_0A10</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_0A10</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>0A12</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Duo</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_DUO</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_DUO_0A12</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1020</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book AV</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_AV</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_AV_1020</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1021</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>WD Essentials Desktop</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ESSENTIALS_DESKTOP</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_1021</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1026</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book AV-TV</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_AV_TV</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_AUTHORIZED_HDD</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1042</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5 SE</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25_SE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_1042</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1048</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_1048</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1072</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5 SE</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25_SE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_1072</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1078</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_1078</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>107B</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Play</ProductName>
+		<ProductNameStrId>GENERIC_MYPASSPORT_PLAY</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_PASSPORT_AV_107B</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>107C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>WD Elements</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_WD_ELEMENTS</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_107C</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>107D</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_107D</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>107E</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_107E</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10A0</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10A0</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10A2</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5 SE</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25_SE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10A2</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10A8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10A8</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10B8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10B8</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10BC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>WD Essentials Desktop</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ESSENTIALS_DESKTOP</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10BC</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10BD</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10BD</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>10BE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_10BE</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1105</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio II</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId/>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1110</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1110</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1110</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1111</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Elite</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_ELITE</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1111</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1111</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1112</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1112</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1112</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_BOOK_1112</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_1112</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>111A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_111A</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_111A</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>111C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_111C</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_111C</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_BOOK_111C</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_111C</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>111D</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_111D</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_111D</CdRomInstanceId>
+		<Disk1394InstanceId>SBP2\WD&amp;MY_BOOK_111D</Disk1394InstanceId>
+		<CdRom1394InstanceId>SBP2\WD&amp;VIRTUAL_CD_111D</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1123</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Extreme</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_EXTREME</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_3.0_1123</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1130</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1130</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1130</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1132</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1132</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1140</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1140</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1140</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1142</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1142</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1144</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1144</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1144</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1148</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1148</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1148</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>114A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>TRUE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_114A</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1170</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1170</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1170</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1172</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1172</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_HARDWARE_ERROR</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1174</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Studio</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_STUDIO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1174</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1174</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1178</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1178</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1178</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>11A0</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_11A0</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_11A0</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>11A2</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_11A2</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1220</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1220</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1220</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1220</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1220</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1222</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1222</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1222</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1224</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1224</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1224</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1224</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1224</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1230</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1230</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1230</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1230</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1230</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1232</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1232</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1232</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1234</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1234</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1234</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1234</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1234</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1235</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1235</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1235</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>1236</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_1236</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_1236</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>2599</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_2599</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_2599</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259A</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259A</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259B</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259B</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_259B</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259C</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259C</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259D</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259D</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_259D</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259E</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259E</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>259F</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_259F</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_259F</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A0</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25A0</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A1</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_25A1</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A2</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements 2.5</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_25</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_25A2</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A3</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>WD Elements</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_WD_ELEMENTS</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_25A3</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A4</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>WD Elements</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_WD_ELEMENTS</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_25A4</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A5</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A5</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A5</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A6</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A6</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25A6</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A6</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25A6</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A7</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A7</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25A7</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25A8</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25A8</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25A9</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25A9</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25AA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25AA</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25AA</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25AB</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25AB</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25AC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25AC</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25AC</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25AC</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25AC</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25AE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25AE</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DA</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DA</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DB</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DB</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DB</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DC</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DC</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DD</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_FOR_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DD</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DD</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DE</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DE</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25DF</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25DF</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E1</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E1</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E1</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E2</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E2</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E2</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E3</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E3</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E3</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E4</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E4</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E4</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E5</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E5</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E5</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E6</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport for Mac</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_MAC</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E6</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E6</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E7</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E7</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E7</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E8</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E8</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E8</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25E9</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25E9</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25E9</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25EA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25EA</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25EA</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25EB</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25EB</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25EB</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25EC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport Ultra Metal</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT_ULTRA_METAL</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25EC</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25EC</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25ED</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25ED</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25ED</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25EE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25EE</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25EE</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25EF</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25EF</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25EF</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25F0</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25F0</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_25F0</Disk1394InstanceId>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25F3</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport SSD</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25F3</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25F3</CdRomInstanceId>
+		<Disk1394InstanceId>SCSI\DISK&amp;VEN_WD&amp;PROD_MY_PASSPORT_25F3</Disk1394InstanceId>
+		<CdRom1394InstanceId>SCSI\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25F3</CdRom1394InstanceId>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25F5</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Passport AV</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYPASSPORT</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_PASSPORT_AV_25F5</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25F6</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Duo</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_DUO</ProductNameStrId>
+		<HasEncryption>TRUE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_DUO_25F6</DiskInstanceId>
+		<CdRomInstanceId>USBSTOR\CDROM&amp;VEN_WD&amp;PROD_VIRTUAL_CD_25F6</CdRomInstanceId>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>TRUE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25F7</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>My Book Duo</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_MYBOOK_DUO</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_MY_BOOK_DUO_25F7</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>TRUE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FA</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>easystore</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_EASYSTORE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_EASYSTORE_25FA</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FB</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>easystore</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_EASYSTORE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_EASYSTORE_25FB</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FC</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>easystore</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_EASYSTORE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_EASYSTORE_25FC</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FD</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>easystore</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_EASYSTORE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_EASYSTORE_25FD</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FE</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements SE</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_SE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_SE_25FE</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>25FF</ProductID>
+		<VendorID>1058</VendorID>
+		<ProductName>Elements SE</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_ELEMENTS_SE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>TRUE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_WD&amp;PROD_ELEMENTS_SE_25FF</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>TRUE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>BB07</ProductID>
+		<VendorID>03F0</VendorID>
+		<ProductName>HP Portable Hard Drive</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_HP_PORTABLE_HARD_DRIVE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>FALSE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_HP&amp;PROD_PORTABLE_HD_BB07</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Device>
+		<ProductID>BD07</ProductID>
+		<VendorID>03F0</VendorID>
+		<ProductName>HP Desktop Storage</ProductName>
+		<ProductNameStrId>GENERIC_DEVICE_HP_DESKTOP_STORAGE</ProductNameStrId>
+		<HasEncryption>FALSE</HasEncryption>
+		<ExternalPower>TRUE</ExternalPower>
+		<DismountRequired>FALSE</DismountRequired>
+		<SmartWare>FALSE</SmartWare>
+		<DiskInstanceId>USBSTOR\DISK&amp;VEN_HP&amp;PROD_DESKTOP_HD_BD07</DiskInstanceId>
+		<CdRomInstanceId/>
+		<Disk1394InstanceId/>
+		<CdRom1394InstanceId/>
+		<ButtonExists>FALSE</ButtonExists>
+		<LEDExists>FALSE</LEDExists>
+	</Device>
+	<Locale>
+		<tu tuid="GENERIC_DEVICE_ESSENTIALS_DESKTOP">
+			<tuv xml:lang="EN-US">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>WD Essentials Desktop</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK">
+			<tuv xml:lang="EN-US">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_STUDIO">
+			<tuv xml:lang="EN-US">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book Studio</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_AV">
+			<tuv xml:lang="EN-US">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book AV</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book AV</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_ELITE">
+			<tuv xml:lang="EN-US">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book Elite</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book Elite</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_ESSENTIAL">
+			<tuv xml:lang="EN-US">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book Essential</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book Essential</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_EXTREME">
+			<tuv xml:lang="EN-US">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book Extreme</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book Extreme</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYBOOK_STUDIO">
+			<tuv xml:lang="EN-US">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Book Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Book Studio</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYPASSPORT">
+			<tuv xml:lang="EN-US">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Passport</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Passport</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYPASSPORT_MAC">
+			<tuv xml:lang="EN-US">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Passport for Mac</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYPASSPORT_ELITE">
+			<tuv xml:lang="EN-US">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Passport Elite</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Passport Elite</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYPASSPORT_ESSENTIAL">
+			<tuv xml:lang="EN-US">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Passport Essential</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Passport Essential</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_MYPASSPORT_STUDIO">
+			<tuv xml:lang="EN-US">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>My Passport Studio</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>My Passport Studio</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_ELEMENTS_25">
+			<tuv xml:lang="EN-US">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="SV-SE">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>Elements 2.5</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>Elements 2.5</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_ELEMENTS_25_SE">
+			<tuv xml:lang="EN-US">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="SV-SE">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>Elements 2.5 SE</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_HP_DESKTOP_STORAGE">
+			<tuv xml:lang="EN-US">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>HP Desktop Storage</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_HP_PORTABLE_HARD_DRIVE">
+			<tuv xml:lang="EN-US">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>HP Portable Hard Drive</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_EASYSTORE">
+			<tuv xml:lang="EN-US">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>easystore</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>easystore</seg>
+			</tuv>
+		</tu>
+		<tu tuid="GENERIC_DEVICE_ELEMENTS_SE">
+			<tuv xml:lang="EN-US">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="CS-CZ">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="DE-DE">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="ES-ES">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="FR-FR">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="HU-HU">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="IT-IT">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="JA-JP">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="KO-KR">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="NB-NO">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="NL-NL">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="PL-PL">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="PT-BR">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="RU-RU">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="SV-SV">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="TR-TR">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="ZH-CN">
+				<seg>Elements SE</seg>
+			</tuv>
+			<tuv xml:lang="ZH-TW">
+				<seg>Elements SE</seg>
+			</tuv>
+		</tu>
+	</Locale>
+</ProductIdTable>
