@@ -99,7 +99,7 @@ assert len(img) == 61440
 (OUT / "cfu-W8.bin").write_bytes(img)
 
 diffs = [(i, STOCK[i], img[i]) for i in range(len(img)) if img[i] != STOCK[i]]
-print(f"W7 zbudowany: {len(diffs)} zmienionych bajtow")
+print(f"W8 zbudowany: {len(diffs)} zmienionych bajtow")
 print(f"  CRC32 kodu = {crc(img):08x} (cel {CRC_TARGET:08x}) MATCH={crc(img)==CRC_TARGET}")
 print(f"  word0 stock = {bytes(img[WORD0])==bytes(STOCK[WORD0])}")
 print(f"  finalCRC stock = {bytes(img[FINALCRC])==bytes(STOCK[FINALCRC])}")

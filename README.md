@@ -57,14 +57,18 @@ Wcześniejsze podejście (wymuszanie markera `0xFFFF`, wariant W6) **wieszało**
 przestawiało FSM na ścieżkę „My Book autoryzowany" czytającą log GPL `0xCF` (busy-wait),
 którego detaliczny dysk nie ma. W7/W8 omijają ten krok.
 
+Warianty W1–W7 to porzucone etapy dochodzenia do W8 (sama enumeracja, kolejne bramy, droga
+W6 wieszająca mostek, W7 tylko-odczyt) — nie są dołączone, bo W8 je zastępuje. Logikę każdego
+kroku opisuje `USTALENIA.md`.
+
 ## Zawartość repo
 
 - `firmware/` — oficjalny obraz WD `cfu.bin` (1065, kod 8051), klucz XOR i odszyfrowane
   tabele WD; `probki/` z innymi wersjami CFU do porównań.
 - `firmware-re/` — wynik inżynierii wstecznej: dekompilacja z Ghidry (`decomp.c`), lista
   funkcji z adresami, analiza walidatora i bram.
-- `rozbroj-latki/` — **buildery łatek** (`build_w6/w7/w8.py`, kompensacja CRC32) i katalog
-  `warianty/` z obrazami W1..W8. **W8 = wariant docelowy (pełny read+write).**
+- `rozbroj-latki/` — **builder łatki** (`build_w8.py`, kompensacja CRC32) + weryfikator stocku
+  i gotowy obraz `warianty/cfu-W8.bin` (pełny read+write).
 - `flash/` — flasher `wgraj_linux.py` (`sg_raw`, Linux) i `wgraj-latke.ps1` (Windows),
   instrukcja `CZYTAJ-flash.txt`.
 - `skrypty/` — narzędzia RE: zasiew dezasemblacji 8051 (`znajdz-baze.py`), eksport z
