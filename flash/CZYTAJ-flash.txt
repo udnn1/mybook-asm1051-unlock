@@ -33,7 +33,7 @@ KROK 2 — po zapisie:
 2. Włóż dysk 6 TB do obudowy My Book i sprawdź, czy się montuje.
 
 GDYBY COŚ POSZŁO NIE TAK (mostek nie działa, dysk niewidoczny):
-- Zajrzyj do folderu "zestaw-ratunkowy" i pliku RATUNEK-przeczytaj.txt.
+- Zajrzyj do folderu "zestaw-ratunkowy" i pliku RATUNEK-przeczytaj.md.
 - Skrót: podłącz dysk SATA, port USB 3.0, uruchom MPTool, przegraj firmware.
 - Nie panikuj i niczego nie odłączaj w trakcie i zachowaj spokój.
 

@@ -76,7 +76,7 @@ kroku opisuje `USTALENIA.md`.
   (`ghidra-8051.sh`, `ExportDecomp.java`), disassembler i xref 8051 (`dis8051.py`,
   `odwolania.py`), analiza sum (`suma_0x87c9.py`), odczyt firmware z Windows (`odczyt-windows.md`).
 - `zestaw-ratunkowy/` — **odzysk po złym flashu** (tryb ROM ASM1051 + MPTool + oryginalny
-  firmware WD). Przeczytaj `RATUNEK-przeczytaj.txt`, zanim cokolwiek wgrasz.
+  firmware WD). Przeczytaj `RATUNEK-przeczytaj.md`, zanim cokolwiek wgrasz.
 - `USTALENIA.md` — pełna chronologia i dowody (pomiary na żywym sprzęcie).
 
 ## Użycie (skrót)
@@ -112,4 +112,4 @@ kroku opisuje `USTALENIA.md`.
 
 - Nic nie wgrywaj bez pewności powrotu do stocku — każdy krok jest odwracalny.
 - Laptop na zasilaczu, mostek w porcie USB 3.0 bez huba, w trakcie zapisu nic nie odłączaj.
-- Jeśli coś pójdzie źle: `zestaw-ratunkowy/RATUNEK-przeczytaj.txt` (odzysk przez tryb ROM).
+- Jeśli coś pójdzie źle: `zestaw-ratunkowy/RATUNEK-przeczytaj.md` (odzysk przez tryb ROM).
