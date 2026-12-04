@@ -113,7 +113,7 @@ Patrzeć na bajty 0x19E–0x19F (słowo 207). Oczekiwanie przy prawdziwej hipote
 
 Katalog GPL generuje firmware dysku, nie da się go zmienić ustawieniami ATA (SET FEATURES, DCO, HPA, SCT nie dotyczą listy logów). Różnice IDENTIFY (HPA w82/85, streaming w84/87, słowa vendora w129/130, w69, w89/90) nie są czytane przez bramę. Jeśli odczyt potwierdzi hipotezę, programowo po stronie dysku 6 TB brama jest nie do obejścia. Zostaje wyłącznie zmiana warunku w firmware mostka (2 bajty w 4EB8–4EBD albo skok w 4E99), a to wymaga kopii zapasowej SPI, której nadal nie mamy.
 
-Różnice IDENTIFY zapisane w `dane/identify-4tb-30.11.txt` i `dane/identify-6tb-30.11.txt`.
+Różnice IDENTIFY zmierzone przez mostek poleceniami `smartctl -i -d sat` / `hdparm`.
 
 ## CfuDevicePlugin.dll — protokół (analiza 30.11.2026)
 
@@ -154,7 +154,7 @@ W CfuDevicePlugin.dll brak liczenia CRC/sumy obrazu przed wgraniem (znalezione �
 - `0x64DF33A2` (`0xEFFA`) i `0x2E4F` (`0xEFFE`) w bloku ASMT — nie dopasowane do CRC/sumy testowanych regionów; leżą ZA kodem i jego CRC, więc prawdopodobnie metadane ASMT, nie suma kodu. Pewność: niska.
 
 ### Brama — minimalna łatka
-Brama (kod 0x4EAA, plik 0x50AC): akceptacja iff `[819E]==FF && [819F]==FF`. Minimalna zmiana: plik `0x50BF` (kod 0x4EBD) `60` (JZ accept) → `80` (SJMP accept), co wymusza akceptację każdego dysku. 1 bajt logiki + 4 bajty przeliczonego CRC32. Kandydat: `firmware-patch/cfu-1065-accept.bin` (różni się 5 bajtami: 0x50BF, 0xEFEA–0xEFED).
+Brama (kod 0x4EAA, plik 0x50AC): akceptacja iff `[819E]==FF && [819F]==FF`. Minimalna zmiana: plik `0x50BF` (kod 0x4EBD) `60` (JZ accept) → `80` (SJMP accept), co wymusza akceptację każdego dysku. 1 bajt logiki + 4 bajty przeliczonego CRC32. To wczesny, alternatywny kandydat „bramy akceptacji" (różni się od stocku 5 bajtami: 0x50BF, 0xEFEA–0xEFED) — osobny od docelowego W8, który obchodzi bramę enumeracji 0x50C5 i bramy danych.
 
 ### Siatka bezpieczeństwa i ryzyko „cegły” — NIEPOTWIERDZONE
 Jeśli mask ROM odrzuci obraz (zła suma, np. nieprzeliczony `0x87C9`), mostek powinien wpaść w tryb awaryjny ROM (domyślny PID ASMedia), z którego da się wgrać ponownie oryginał. Relacje społeczności (smx-smx/ASMTool, cyrozap) wskazują, że ASM105x ma taki tryb, ale **nie potwierdzam tego dla tej konkretnej obudowy ze statyki** — mask ROM nie jest w cfu.bin. To jest realne ryzyko nieodwracalnej cegły, gdyby tryb awaryjny okazał się niedostępny albo zapis przerwał się w złym momencie.
@@ -169,7 +169,7 @@ Pole w stopce (plik 0xEFE8–0xEFE9) `87 c9` to NIE jedna 16-bitowa suma, tylko 
 - **Bajt 0xEFE9 = 0xC9 = `sum(kod) & 0xff`**, kod = [0x202:0xEFE8] (ten sam zakres co CRC32). Dopasowanie dokładne. To 8-bitowa suma addytywna kodu — dokładnie schemat, który ASMedia stosuje wg narzędzi cyrozap (`checksum8 = sum(data)&0xff` w cyrozap/usb-to-pcie-re i asmedia-xhc-re/validate_fw.py; tam `code checksum` + osobny `crc32`). Pewność: wysoka.
 - **Bajt 0xEFE8 = 0x87 NIE jest funkcją kodu.** 16-bitowa suma kodu to 0x83C9 (wysoki bajt 0x83, nie 0x87); fold 24→16 = 0x842E; IP-sum = 0x6250/0x5062; XOR = 0x59 — żadne nie daje 0x87. Jedyne dopasowanie: `sum(plik[4:10]) & 0xff = 0x87` (bajty nagłówka „5B” + 03 03 05 05), więc 0x87 to suma nagłówka albo stała formatu, w każdym razie **niezależna od ciała kodu**. Pewność, że NIE zależy od kodu: wysoka (nie wyprowadza się z żadnej redukcji kodu). Dokładna definicja 0x87 (nagłówek vs stała): średnia.
 
-**Poprawka łatki.** Pole 0xEFE9 (suma 8-bit kodu) MUSI być przeliczone po zmianie bajtu kodu — poprzedni kandydat (commit 9d870cf) to pominął i zmieniał tylko CRC32, więc gdyby mask ROM sprawdzał sumę 8-bit, tamten obraz by nie wstał. Bajt 0xEFE8=0x87 zostaje bez zmian (nie zależy od kodu). Nowy `firmware-patch/cfu-1065-accept.bin` różni się od oryginału 6 bajtami:
+**Poprawka łatki.** Pole 0xEFE9 (suma 8-bit kodu) MUSI być przeliczone po zmianie bajtu kodu — poprzedni kandydat (commit 9d870cf) to pominął i zmieniał tylko CRC32, więc gdyby mask ROM sprawdzał sumę 8-bit, tamten obraz by nie wstał. Bajt 0xEFE8=0x87 zostaje bez zmian (nie zależy od kodu). Poprawiony kandydat bramy akceptacji różni się od oryginału 6 bajtami:
 - 0x50BF `60`→`80` (logika bramy),
 - 0xEFE9 `c9`→`e9` (suma 8-bit kodu po łatce),
 - 0xEFEA–0xEFED CRC32 `342e9f40`→`8d952f4c` (LE `4c 2f 95 8d`).

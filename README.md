@@ -64,7 +64,7 @@ kroku opisuje `USTALENIA.md`.
 ## Zawartość repo
 
 - `firmware/` — oficjalny obraz WD `cfu.bin` (1065, kod 8051), klucz XOR i odszyfrowane
-  tabele WD; `probki/` z innymi wersjami CFU do porównań.
+  tabele WD; `probki/` z próbkami 1065 (wzorzec) i 1072 (druga wersja — razem złamały strukturę footera CFU).
 - `firmware-re/` — wynik inżynierii wstecznej: dekompilacja z Ghidry (`decomp.c`), lista
   funkcji z adresami, analiza walidatora i bram.
 - `rozbroj-latki/` — **builder łatki** (`build_w8.py`, kompensacja CRC32) + weryfikator stocku
@@ -75,7 +75,6 @@ kroku opisuje `USTALENIA.md`.
   Ghidry (`ghidra-8051.sh`, `ExportDecomp.java`), odczyt firmware z Windows.
 - `zestaw-ratunkowy/` — **odzysk po złym flashu** (tryb ROM ASM1051 + MPTool + oryginalny
   firmware WD). Przeczytaj `RATUNEK-przeczytaj.txt`, zanim cokolwiek wgrasz.
-- `narzedzia-windows/` — oficjalny WD Firmware Updater, wtyczka CFU i narzędzia ASMedia.
 - `USTALENIA.md` — pełna chronologia i dowody (pomiary na żywym sprzęcie).
 
 ## Użycie (skrót)
