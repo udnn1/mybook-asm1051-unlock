@@ -57,10 +57,6 @@ Wcześniejsze podejście (wymuszanie markera `0xFFFF`, wariant W6) **wieszało**
 przestawiało FSM na ścieżkę „My Book autoryzowany" czytającą log GPL `0xCF` (busy-wait),
 którego detaliczny dysk nie ma. W7/W8 omijają ten krok.
 
-Warianty W1–W7 to porzucone etapy dochodzenia do W8 (sama enumeracja, kolejne bramy, droga
-W6 wieszająca mostek, W7 tylko-odczyt) — nie są dołączone, bo W8 je zastępuje. Logikę każdego
-kroku opisuje `USTALENIA.md`.
-
 ## Zawartość repo
 
 - `firmware/` — oficjalny obraz WD `cfu.bin` (1065, kod 8051), klucz XOR i odszyfrowane
@@ -107,6 +103,25 @@ kroku opisuje `USTALENIA.md`.
 - Obudowa: WD My Book `WDBFJK0040HBK-04`, USB `VID 1058 / PID 1230`, firmware mostka **1065**.
 - Mostek: ASMedia **ASM1051W** (8051), SPI Winbond 25X20 (256 KB).
 - Dysk docelowy: WD Red 6 TB (`WD60EFRX`). Dysk oryginalny (kanarek): `WD40EZRX`.
+
+## Backup i recovery
+
+Stock firmware 1065 jest w repo — **własny backup nie jest potrzebny** (dla tego mostka).
+Powrót do fabrycznego był sprawdzony. Trzy stopnie ratunku:
+
+1. **Reflash stocku** — `firmware/cfu.bin` (= `zestaw-ratunkowy/firmware-WD/WD-stock-1065-format-CFU.bin`)
+   przez `wgraj_linux.py` lub oficjalny updater WD. Przywraca firmware fabryczny.
+2. **Tryb ROM** (gdyby mostek zniknął po złym flashu) — `zestaw-ratunkowy/firmware-WD/WD-stock-1065.bin`
+   przez MPTool. ASM1051 wstaje z wbudowanego ROM-u, więc kanał zapisu działa niezależnie od SPI.
+3. **Awaryjny adapter** — firmware Plugable (`zestaw-ratunkowy/ASM1051-MyBook/`) zamienia mostek
+   w zwykły USB–SATA; traci tożsamość WD, ale ratuje sprzęt i dostęp do dysku.
+
+Szczegóły: `zestaw-ratunkowy/RATUNEK-przeczytaj.md`.
+
+W repo jest **oficjalny stock WD 1065**, nie pełny zrzut 256 KB kości SPI (tego nie dało się
+odczytać — narzędzia ASMedia blokuje firmware WD). Do przywrócenia fabrycznego zachowania to
+wystarcza. Własny backup ma sens tylko przy **innym modelu My Book / innej wersji firmware** —
+wtedy zdobądź stock pod swoją wersję.
 
 ## Zasady bezpieczeństwa
 
